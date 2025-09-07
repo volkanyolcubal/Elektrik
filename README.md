@@ -1,0 +1,2 @@
+# Elektrik
+elektrik hesaplamak
